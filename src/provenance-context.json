@@ -55,9 +55,12 @@
         "Environments": "prov:Entity",
         "Activities": "prov:Activity",
         "Software": "prov:Agent",
-        "Atlocation": "prov:atLocation",
-        "Checksum": "spdx:Checksum",
-        "ChecksumAlgorithm": "spdx:ChecksumAlgorithm",
-        "ChecksumValue": "spdx:ChecksumValue"
+        "AtLocation": "prov:atLocation",
+        "Checksum": "spdx:checksum",
+        "ChecksumAlgorithm": {
+          "@id": "spdx:algorithm",
+          "@type": "@id"
+        },
+        "ChecksumValue": "spdx:checksumValue"
     }
 }

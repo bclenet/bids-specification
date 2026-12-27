@@ -650,11 +650,15 @@ ChecksumValue:
   name: ChecksumValue
   display_name: ChecksumValue
   description: |
-    A lower case hexadecimal encoded digest value.
+    Value of the checksum.
+
+    If the algorithm is listed as a [SPDX `spdx:ChecksumAlgorithm`](https://spdx.org/rdf/terms/#d4e2129)
+    then the value MUST be a lower case hexadecimal encoded digest value.
+    For any other algorithm, the value MUST be written as defined by that algorithm.
 
     Corresponds to [SPDX `spdx:checksumValue`](https://spdx.org/rdf/terms/#d4e1053).
   type: string
-  format: label
+  format: string
 ChemicalShiftOffset:
   name: ChemicalShiftOffset
   display_name: Chemical Shift Offset
